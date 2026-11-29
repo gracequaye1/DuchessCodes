@@ -1,1 +1,1 @@
-[![CoderCard for @DuchessCodes](https://coderlegion.com/codercard/DuchessCodes.svg)](https://coderlegion.com/user/DuchessCodes?ref=2836&utm_source=codercard&utm_medium=embed)
+<a href="https://coderlegion.com/user/DuchessCodes?ref=2836&amp;utm_source=codercard&amp;utm_medium=embed"><img src="https://coderlegion.com/codercard/DuchessCodes.svg" alt="CoderCard for @DuchessCodes"></a>
